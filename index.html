@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Little Story</title>
+<meta name="theme-color" content="#0e0a0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@300;400&family=Reenie+Beanie&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- Tombol musik: taruh file di assets/audio/music.mp3 -->
+<button class="music" id="music" aria-label="Putar musik" aria-pressed="false">
+  <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4"><path class="i-play" d="M9 18V6l10-2v12"/><circle class="i-play" cx="7" cy="18" r="2"/><circle class="i-play" cx="17" cy="16" r="2"/><path class="i-pause" d="M8 5v14M16 5v14"/></svg>
+</button>
+<audio id="bgm" loop preload="none"></audio>
+
+<main>
+<!-- 1. HERO — foto: assets/images/hero.jpg -->
+<section class="hero" data-theme="dark" id="top">
+  <div class="hero__bg"><img src="assets/images/heronew.png" alt="Kami berdua di depan tirai merah muda" class="px" data-pos="50% 30%" fetchpriority="high"></div>
+  <div class="hero__shade"></div>
+  <div class="hero__inner">
+    <p class="hero__kicker">A little story about us</p>
+    <h1 class="hero__title" data-split="chars">Our Little Story</h1>
+    <p class="hero__sub">Every moment with you is my favorite memory.</p>
+    <div class="hero__foot">
+      <span class="hero__date" data-cfg="date">13 November</span>
+      <a href="#beginning" class="btn" id="start">Start Our Story</a>
+    </div>
+  </div>
+  <div class="scroll-ind" aria-hidden="true"><span>scroll</span><i></i></div>
+</section>
+
+<!-- 2. OUR BEGINNING — foto: first-meet.jpg -->
+<section class="begin" id="beginning" data-theme="dark">
+  <div class="begin__fig">
+    <div class="mask"><img src="assets/images/memory-05.jpeg" alt="Kami berfoto dengan piala" loading="lazy" class="px" data-pos="50% 25%"></div>
+    <span class="scribble float">the day we were us</span>
+  </div>
+  <div class="begin__txt">
+    <h2 class="display" data-split="words">It All Started With You</h2>
+    <p class="lede" data-blur>Sebelum menjadi sejauh ini, ada sebuah awal sederhana yang mungkin tidak pernah kita sangka akan menjadi cerita seindah sekarang.</p>
+  </div>
+</section>
+
+<!-- 3. MEMORIES — foto: memory-01..06.jpg (klik untuk lightbox) -->
+<section class="mem" id="memories" data-theme="light">
+  <h2 class="display mem__title" data-split="words">Little Moments, Big Memories</h2>
+  <div class="mem__grid">
+    <figure class="m m1 tilt"><div class="mask"><img src="assets/images/memory-01.jpg" alt="Foto photobooth di depan cermin" loading="lazy" class="px" data-lightbox></div><figcaption>Photobooth day</figcaption></figure>
+    <figure class="m m2 tilt pol"><div class="mask"><img src="assets/images/memory-02.jpeg" alt="Buket bunga di pinggir jalan" loading="lazy" class="px" data-lightbox></div><figcaption>Birthdays are better with you</figcaption></figure>
+    <figure class="m m3 tilt"><div class="mask"><img src="assets/images/memory-03.png" alt="Kami memakai helm di sirkuit go-kart" loading="lazy" class="px" data-lightbox></div></figure>
+    <figure class="m m4 tilt pol"><div class="mask"><img src="assets/images/memory-06.jpg" alt="Buket dan boneka kelinci" loading="lazy" class="px" data-lightbox></div><figcaption>Gokart with you</figcaption></figure>
+    <figure class="m m5 tilt"><div class="mask"><img src="assets/images/memory-04.jpeg" alt="Selfie cermin berdua" loading="lazy" class="px" data-lightbox></div></figure>
+    <figure class="m m6 tilt"><div class="mask"><img src="assets/images/memory-05.jpeg" alt="Memegang hasil photobooth" loading="lazy" class="px" data-pos="50% 20%" data-lightbox></div><figcaption>Our strip</figcaption></figure>
+  </div>
+</section>
+
+<!-- 4. JOURNEY — tanggal & deskripsi: ganti teks di dalam .tl__item -->
+<section class="journey" id="journey" data-theme="dark">
+  <h2 class="display journey__title" data-split="words">Our Journey</h2>
+  <div class="tl">
+    <div class="tl__line"><i></i></div>
+    <article class="tl__item"><div class="tl__img mask"><img src="assets/images/moment-04.jpg" alt="" loading="lazy"></div><div class="tl__txt"><time>13 November</time><h3>First Meet</h3><p>Siapa sangka, dari sekian banyak orang yang kita temui dalam hidup, akhirnya kita dipertemukan. Saat itu mungkin semuanya terasa biasa saja, tanpa pernah terpikir bahwa seseorang yang awalnya asing dan milik orang lain akan menjadi sosok yang begitu berarti. Andai bisa kembali ke hari itu, aku ingin mengingat setiap detailnya lebih lama.</p></div></article>
+    <article class="tl__item"><div class="tl__img mask"><img src="assets/images/memory-01.jpg" alt="" loading="lazy"></div><div class="tl__txt"><time>13 November</time><h3>First Date</h3><p>Tidak ada tempat mewah, tidak ada rencana yang luar biasa. Hanya kita, perpustakaan, beberapa tangkai bunga dari Rawabelong, dan ayam geprek sebelum pulang. Entah kenapa, semakin waktu berlalu, semakin aku sadar bahwa kebahagiaan ternyata bisa sesederhana itu. Kalau boleh meminta satu hal, aku ingin kembali ke hari itu, bukan untuk mengubah apa pun, hanya untuk merasakannya sekali lagi.</p></div></article>
+    <article class="tl__item"><div class="tl__img mask"><img src="assets/images/moment-03.jpg" alt="" loading="lazy"></div><div class="tl__txt"><time>13 November</time><h3>Special Moments</h3><p>Ada banyak hal kecil yang mungkin sudah kita lupakan, tetapi entah kenapa beberapa di antaranya masih tersimpan begitu jelas di ingatanku. Senyummu, tawamu, cara kita menghabiskan waktu dengan muter-muter satu kecamatan dan sampai satu kota, dan percakapan sederhana yang tidak pernah terasa membosankan. Mungkin bagimu itu hanya hari biasa, tetapi bagiku, semuanya adalah kenangan yang berharga.</p></div></article>
+    <article class="tl__item"><div class="tl__img mask"><img src="assets/images/IMG-20251221-WA0094.jpg" alt="" loading="lazy"></div><div class="tl__txt"><time>13 November</time><h3>Unforgettable Memories</h3><p>"Waktu mungkin akan membawa kita semakin jauh dari hari-hari itu, tetapi tidak akan pernah bisa menghapus apa yang pernah kita rasakan. Ada kenangan yang tidak perlu diabadikan dalam foto, karena bahkan tanpa melihatnya, hati masih tahu bagaimana rasanya. Dan bagiku, beberapa momen bersamamu akan selalu menjadi bagian yang paling ingin kujaga.</p></div></article>
+    <article class="tl__item"><div class="tl__img mask"><img src="assets/images/memory-04.jpg" alt="" loading="lazy"></div><div class="tl__txt"><time>13 November</time><h3>Today, Still With You</h3><p>Jika ditanya bagaimana perasaanku hari ini, jawabannya sederhana: aku bersyukur. Bersyukur karena dari sekian banyak kemungkinan dalam hidup, aku pernah dipertemukan denganmu. Terima kasih sudah menjadi bagian dari hari-hariku, baik yang penuh tawa maupun yang penuh air mata. Aku tidak meminta perjalanan yang selalu sempurna, aku hanya berharap kita tetap punya alasan untuk saling memilih, lagi dan lagi.</p></div></article>
+  </div>
+</section>
+
+<!-- 5. STICKY CARDS — ganti src & caption -->
+<section class="stack" id="stack" data-theme="light">
+  <div class="stack__head"><h2 class="display" data-split="words">Pages From Our Album</h2></div>
+  <div class="stack__list">
+    <figure class="card"><img src="assets/images/memory-06.jpg" alt="Go-kart" loading="lazy"><figcaption>Fast lane, slow heart</figcaption></figure>
+    <figure class="card"><img src="assets/images/moment-01.jpg" alt="Polaroid" loading="lazy"><figcaption>Kept in a frame</figcaption></figure>
+    <figure class="card"><img src="assets/images/IMG_20260328_230307.jpg" alt="Buket dan kelinci" loading="lazy"><figcaption>Hari termacet dan ter pegel</figcaption></figure>
+    <figure class="card"><img src="assets/images/moment-02.jpg" alt="Foto dalam bingkai" loading="lazy"><figcaption>A day to remember</figcaption></figure>
+    <figure class="card"><img src="assets/images/memory-02.jpg" alt="Bunga" loading="lazy"><figcaption>Always, in bloom</figcaption></figure>
+  </div>
+</section>
+
+<!-- 6. LOOP — teks marquee bisa diganti -->
+<section class="loop" id="loop" data-theme="dark" aria-label="Kata-kata untukmu">
+  <div class="row row--text" data-dir="1"><div class="track"><span>You Are My Favorite Person</span><span>Forever My Favorite Hello</span></div></div>
+  <div class="row row--img" data-dir="-1"><div class="track">
+    <img src="assets/images/memory-03.png" alt="" loading="lazy"><img src="assets/images/moment-04.jpg" alt="" loading="lazy"><img src="assets/images/memory-05.jpeg" alt="" loading="lazy"><img src="assets/images/moment-01.jpg" alt="" loading="lazy"><img src="assets/images/memory-06.jpg" alt="" loading="lazy"><img src="assets/images/memory-01.jpg" alt="" loading="lazy">
+  </div></div>
+  <div class="row row--text row--out" data-dir="-1"><div class="track"><span>Every Moment Matters</span><span>Still Choosing You</span></div></div>
+</section>
+
+<!-- 7. LETTER — ganti isi surat di bawah -->
+<section class="letter" id="letter" data-theme="light">
+  <div class="paper">
+    <div class="seal" aria-hidden="true"></div>
+    <h2 class="display" data-split="words">A Letter From My Heart</h2>
+    <div class="paper__body" data-lines>
+      <p>Untuk <span data-cfg="partner">-Risya-</span>,</p>
+      <p>Tulis isi suratmu di sini. Ceritakan apa yang kamu syukuri, hal kecil yang selalu kamu ingat, dan janji yang ingin kamu tepati.</p>
+      <p>Setiap paragraf akan muncul perlahan saat surat ini dibaca. Tambah atau kurangi paragraf sesukamu.</p>
+      <p class="sign">Dengan sepenuh hati,<br><span data-cfg="me">[ Nama Kamu ]</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- 8. CLOSING — foto: closing.jpg -->
+<section class="close" id="closing" data-theme="dark">
+  <div class="close__bg"><img src="assets/images/closing.jpg" alt="Kami berdua berdiri saling membelakangi" loading="lazy" class="px" data-pos="50% 25%"></div>
+  <div class="close__shade"></div>
+  <div class="close__inner">
+    <h2 class="display close__h" data-split="words">And This Is Just The Beginning...</h2>
+    <p class="close__p" data-blur>Thank You For Being Part Of My Story.</p>
+    <p class="close__love" data-split="chars">I Love You, Always.</p>
+    <span class="hero__date" data-cfg="date">13 November</span>
+  </div>
+  <footer>Made with love, for <span data-cfg="partner">-Risya-</span> <a href="#top" id="toTop">Back to start</a></footer>
+</section>
+</main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto" hidden><button class="lb__x" aria-label="Tutup">&times;</button><img alt=""></div>
+
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
